@@ -29,7 +29,8 @@ export default function Header({
               position: 'relative',
               display: 'flex',
               justifyContent: 'center',
-              alignItems: 'center'
+              alignItems: 'center',
+              gap: '10px'
             }}
           >
             <IoPersonAdd size={20} onClick={onInvite} />

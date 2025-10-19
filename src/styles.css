@@ -113,8 +113,8 @@ body,
 
 .side-drawer-inner {
   width: 280px;
-  background: #0b1220;
-  color: white;
+  background: white;
+  color: black;
   padding: 16px;
   height: 100vh;
 }
